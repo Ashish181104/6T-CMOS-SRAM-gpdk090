@@ -1,0 +1,19 @@
+# Cadence Virtuoso / Spectre temporary & lock files
+*.cdslck*
+*.oa-
+*.tmp.*
+*.log
+*.raw/
+*.psf/
+simulation/
+psf/
+libManager.log*
+CDS.log*
+panic.log*
+.cadence/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
